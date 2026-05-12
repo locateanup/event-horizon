@@ -4,6 +4,9 @@
 
 **One config file. Drop in your posts. Deploy anywhere.**
 
+🔗 **[Live Demo → event-horizon.pages.dev](https://event-horizon.pages.dev)**
+
+![Demo](image.png)
 ---
 
 ## Why Event Horizon?
