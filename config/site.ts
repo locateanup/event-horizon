@@ -20,10 +20,10 @@ export const siteConfig = {
   description: 'A clean, fast blog built with Next.js. Articles, guides, and tutorials on topics you care about.',
 
   /** Production URL — no trailing slash */
-  url: 'https://yourdomain.com',
+  url: 'https://event-horizon.pages.dev',
 
   /** Short domain label shown in the footer and OG image */
-  domain: 'yourdomain.com',
+  domain: 'event-horizon.pages.dev',
 
   // ── Author ─────────────────────────────────────────────────
   author: {
